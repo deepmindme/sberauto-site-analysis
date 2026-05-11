@@ -1,0 +1,250 @@
+{
+  "logistic_coefficients": {
+    "top_positive": [
+      {
+        "feature": "cat__utm_adcontent_PkybGvWbaqORmxjNunqZ",
+        "coefficient": 2.920166507949701
+      },
+      {
+        "feature": "cat__utm_adcontent_xhoenQgDQsgfEPYNPwKO",
+        "coefficient": 2.8025143176958505
+      },
+      {
+        "feature": "cat__utm_adcontent_dUuXlWzvmhDSyclWRhNP",
+        "coefficient": 1.705804389775353
+      },
+      {
+        "feature": "cat__utm_campaign_DsqwamlMwRgMTyspCjFR",
+        "coefficient": 1.70096158020815
+      },
+      {
+        "feature": "cat__utm_source_ghoaGAksqhKomdFrxgyJ",
+        "coefficient": 1.6489801750704014
+      },
+      {
+        "feature": "cat__utm_source_eLzNJHzPelJpEyBwMrKo",
+        "coefficient": 1.63202733982582
+      },
+      {
+        "feature": "cat__utm_keyword_pucKZkLDtpMDBTobJAJG",
+        "coefficient": 1.5987287446577554
+      },
+      {
+        "feature": "cat__utm_campaign_QejVLgNgzFMqjZPsnfxa",
+        "coefficient": 1.5427874544527194
+      },
+      {
+        "feature": "cat__utm_source_nrKihqcWGIzDsOqljdAv",
+        "coefficient": 1.4173458761583408
+      },
+      {
+        "feature": "cat__utm_source_oZCzWSykfixnjMPDNjSU",
+        "coefficient": 1.3818768489685516
+      },
+      {
+        "feature": "cat__utm_campaign_okTXSMadDkjvntEHzIjp",
+        "coefficient": 1.3763980814087513
+      },
+      {
+        "feature": "cat__utm_source_QxAxdyPLuQMEcrdZWdWb",
+        "coefficient": 1.2629470522012722
+      },
+      {
+        "feature": "cat__utm_medium_cpa",
+        "coefficient": 1.2582709526328943
+      },
+      {
+        "feature": "cat__utm_source_bByPQxmDaMXgpHeypKSM",
+        "coefficient": 1.1570783922978816
+      },
+      {
+        "feature": "cat__geo_city_Domodedovo",
+        "coefficient": 1.1007265185902528
+      },
+      {
+        "feature": "cat__utm_source_aXQzDWsJuGXeBXexNHjc",
+        "coefficient": 1.0905225263866833
+      },
+      {
+        "feature": "cat__utm_campaign_jqlUOdZBNZYfInQVcZlS",
+        "coefficient": 1.0555384326185628
+      },
+      {
+        "feature": "cat__geo_city_Minsk",
+        "coefficient": 1.0544107393232678
+      },
+      {
+        "feature": "cat__geo_city_Makhachkala",
+        "coefficient": 1.0482146221308628
+      },
+      {
+        "feature": "cat__utm_source_geDcueAOghDzHkGMmdOq",
+        "coefficient": 1.0298061401682008
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "cat__geo_city_Lulea",
+        "coefficient": -4.1158607866363
+      },
+      {
+        "feature": "cat__geo_city_Prineville",
+        "coefficient": -3.4670908779774834
+      },
+      {
+        "feature": "cat__geo_city_Ashburn",
+        "coefficient": -3.075824505104167
+      },
+      {
+        "feature": "cat__geo_city_Forest City",
+        "coefficient": -3.058287730745247
+      },
+      {
+        "feature": "cat__geo_city_Dublin",
+        "coefficient": -2.9767946212336174
+      },
+      {
+        "feature": "cat__utm_adcontent_TuyPWsGQruPMpKvRxeBF",
+        "coefficient": -2.5197186616416007
+      },
+      {
+        "feature": "cat__utm_source_fgymSoTvjKPEgaIJqsiH",
+        "coefficient": -2.2542060886816513
+      },
+      {
+        "feature": "cat__utm_source_vFcAhRxLfOWKhvxjELkx",
+        "coefficient": -2.234631412042797
+      },
+      {
+        "feature": "cat__utm_adcontent_XKsYZiUFcdkUXQpoLKyS",
+        "coefficient": -2.0280585174302437
+      },
+      {
+        "feature": "cat__device_os_other",
+        "coefficient": -1.9360645221676633
+      },
+      {
+        "feature": "cat__utm_campaign_LUlvACDKkkOkiSuiwaBs",
+        "coefficient": -1.898099351832736
+      },
+      {
+        "feature": "cat__utm_source_SzZERoLMmrEUEhDaYcyN",
+        "coefficient": -1.8698882265728547
+      },
+      {
+        "feature": "cat__utm_campaign_ULAUPJGgNiZYQgwZwZGR",
+        "coefficient": -1.640014916547777
+      },
+      {
+        "feature": "cat__utm_campaign_AqudXfUnmXWSDWVGYaXr",
+        "coefficient": -1.568938295163531
+      },
+      {
+        "feature": "cat__geo_country_Ireland",
+        "coefficient": -1.5455411546156397
+      },
+      {
+        "feature": "cat__utm_keyword_iDrLOaeBXQjJLmhvuWWP",
+        "coefficient": -1.5385940334663541
+      },
+      {
+        "feature": "cat__utm_campaign_vRLTQQKAsFQMxbcHGPhu",
+        "coefficient": -1.45251690953736
+      },
+      {
+        "feature": "cat__utm_campaign_FTjNLDyTrXaWYgZymFkV",
+        "coefficient": -1.3785338100862146
+      },
+      {
+        "feature": "cat__utm_adcontent_UxrnyMlRBSOhOjytXnMG",
+        "coefficient": -1.366594858196815
+      },
+      {
+        "feature": "cat__utm_source_gDBGzjFKYabGgSPZvrDH",
+        "coefficient": -1.3214556751861648
+      }
+    ]
+  },
+  "permutation_importance": [
+    {
+      "feature": "visit_date",
+      "importance_mean": 0.06069697987552628,
+      "importance_std": 0.009960209869354456
+    },
+    {
+      "feature": "utm_campaign",
+      "importance_mean": 0.04607817308785345,
+      "importance_std": 0.003110797326467159
+    },
+    {
+      "feature": "utm_medium",
+      "importance_mean": 0.04515543955057607,
+      "importance_std": 0.007327518556237932
+    },
+    {
+      "feature": "visit_number",
+      "importance_mean": 0.02654700535401248,
+      "importance_std": 0.0017652078994199202
+    },
+    {
+      "feature": "device_screen_resolution",
+      "importance_mean": 0.01973764265911948,
+      "importance_std": 0.0029546887350480862
+    },
+    {
+      "feature": "utm_source",
+      "importance_mean": 0.015911162535746797,
+      "importance_std": 0.00172889947319991
+    },
+    {
+      "feature": "utm_adcontent",
+      "importance_mean": 0.011532518639214376,
+      "importance_std": 0.0020998568254329557
+    },
+    {
+      "feature": "geo_city",
+      "importance_mean": 0.009954536697318753,
+      "importance_std": 0.004351500983222022
+    },
+    {
+      "feature": "device_brand",
+      "importance_mean": 0.008088651377007428,
+      "importance_std": 0.004436694744941764
+    },
+    {
+      "feature": "device_browser",
+      "importance_mean": 0.004253414026974138,
+      "importance_std": 0.0009307457053989249
+    },
+    {
+      "feature": "visit_time",
+      "importance_mean": 0.003772973926969884,
+      "importance_std": 0.0006908347514758617
+    },
+    {
+      "feature": "utm_keyword",
+      "importance_mean": 0.0031556582214295656,
+      "importance_std": 0.0007444564513294066
+    },
+    {
+      "feature": "device_os",
+      "importance_mean": 0.00243806997815769,
+      "importance_std": 0.0010029798472599484
+    },
+    {
+      "feature": "device_model",
+      "importance_mean": 0.0013973813355286913,
+      "importance_std": 0.00011520529772529718
+    },
+    {
+      "feature": "geo_country",
+      "importance_mean": 0.0011848848617260765,
+      "importance_std": 0.0014699298580165745
+    },
+    {
+      "feature": "device_category",
+      "importance_mean": 0.00048636994981965387,
+      "importance_std": 0.0004193834242249027
+    }
+  ]
+}

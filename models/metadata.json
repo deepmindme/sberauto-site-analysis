@@ -1,0 +1,68 @@
+{
+  "created_at": "2026-05-11T15:39:28.657786+00:00",
+  "model_name": "hist_gradient_boosting",
+  "threshold": 0.05890406777006069,
+  "features": [
+    "visit_date",
+    "visit_time",
+    "visit_number",
+    "utm_source",
+    "utm_medium",
+    "utm_campaign",
+    "utm_adcontent",
+    "utm_keyword",
+    "device_category",
+    "device_os",
+    "device_brand",
+    "device_model",
+    "device_screen_resolution",
+    "device_browser",
+    "geo_country",
+    "geo_city"
+  ],
+  "engineered_features": [
+    "utm_source",
+    "utm_medium",
+    "utm_campaign",
+    "utm_adcontent",
+    "utm_keyword",
+    "device_category",
+    "device_os",
+    "device_brand",
+    "device_model",
+    "device_browser",
+    "geo_country",
+    "geo_city",
+    "visit_weekday",
+    "visit_number",
+    "visit_hour",
+    "visit_month",
+    "screen_width",
+    "screen_height",
+    "screen_ratio",
+    "is_organic",
+    "is_paid",
+    "is_mobile",
+    "is_desktop",
+    "is_russia",
+    "is_moscow",
+    "is_spb"
+  ],
+  "target_rate": 0.027049926829609224,
+  "n_rows": 1860042,
+  "sample_size": null,
+  "metrics": {
+    "dummy_prior": {
+      "valid_roc_auc": 0.5
+    },
+    "logistic_regression": {
+      "valid_roc_auc": 0.6906522375353453
+    },
+    "hist_gradient_boosting": {
+      "valid_roc_auc": 0.7095973793650119,
+      "valid_f1_at_threshold": 0.12718747126746394,
+      "test_roc_auc": 0.7102591811805437,
+      "test_f1_at_threshold": 0.1266024658038398
+    }
+  }
+}

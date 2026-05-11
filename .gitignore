@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.pytest_cache/
+.mypy_cache/
+ga_hits.csv
+ga_hits.pkl
+ga_sessions.csv
+ga_sessions.pkl
+sberauto_project.zip
+
